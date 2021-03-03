@@ -146,7 +146,9 @@
 
 "description": "A donut glazed with chocolate",
 
-"qtyAvailable": 1
+"qtyAvailable": 1,
+
+"orderItems": [12,21,33]
 
 }
 
@@ -161,6 +163,8 @@
 "description": String,
 
 "qtyAvailable": Number,
+
+"orderItems": [Number]
 
 }
 
