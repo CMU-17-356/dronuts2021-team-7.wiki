@@ -8,5 +8,5 @@ Welcome to the dronuts2021-team-7 wiki!
 
 1. [Aditya Chanana](https://github.com/CMU-17-356/dronuts2021-team-7/wiki/Aditya-HW3-Prototype)
 
-2. [Ayaan Hussain]
-(https://drive.google.com/file/d/1a0mZC2iROOaepLKscPOUc0kk3COhbwLq/view?usp=drivesdk)
+2. [Ayaan Hussain](https://drive.google.com/file/d/1a0mZC2iROOaepLKscPOUc0kk3COhbwLq/view?usp=drivesdk)
+
