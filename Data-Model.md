@@ -56,6 +56,8 @@
 
 "lastName": "Chanana",
 
+"ordersAssigned": [1,2,3]
+
 }
 
 ### Schema
@@ -67,6 +69,8 @@
 "firstName": String,
 
 "lastName": String,
+
+"ordersAssigned": [Number]
 
 }
 
