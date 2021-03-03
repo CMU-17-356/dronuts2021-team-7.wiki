@@ -1,5 +1,3 @@
-# Data Model
-
 ## Customer
 
 #### Example
