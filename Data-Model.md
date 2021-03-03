@@ -78,6 +78,8 @@
 
 "id": 1,
 
+"order": 1,
+
 }
 
 ### Schema
@@ -85,6 +87,8 @@
 {
 
 "id": Number,
+
+"order": ?Number,
 
 }
 
@@ -204,6 +208,8 @@
 
 "zipCode": "15289",
 
+"orders": [1,11,43],
+
 }
 
 ### Schema
@@ -221,5 +227,7 @@
 "state": String,
 
 "zipCode": String,
+
+"orders": [Number]
 
 }
