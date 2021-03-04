@@ -10,3 +10,4 @@ Welcome to the dronuts2021-team-7 wiki!
 
 2. [Ayaan Hussain](https://drive.google.com/file/d/1a0mZC2iROOaepLKscPOUc0kk3COhbwLq/view?usp=drivesdk)
 
+3. [Adam Zhang](https://www.figma.com/file/UNEjV5vOEVm1ZHSFW7aqz3/Dronut-7?node-id=0%3A1)
